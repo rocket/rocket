@@ -31,8 +31,8 @@ jobs:
       - name: Build example_bass
         run: make examples/example_bass examples/example_bass-player
   build-macos:
-    name: Build (macOS)
-    runs-on: macos-12
+    name: Build (macOS x64)
+    runs-on: macos-15-intel
     env:
       CPPFLAGS: -DGL_SILENCE_DEPRECATION
     steps:
